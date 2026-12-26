@@ -2,7 +2,7 @@
 
 I study Software Engineering at the University of Jeddah and am looking for **internships and part-time technical roles** in software development, testing, or analysis.
 
-## [Yusr · يُسر](https://github.com/Anas-Aboud/Yusr) — Saudi business licensing in Arabic
+## [Yusr · يُسر](https://github.com/Anas-Aboud/Yusr) | Saudi business licensing in Arabic
 
 [Try the Arabic demo](https://yusr-sa.vercel.app/) · [See how activity matching works](https://github.com/Anas-Aboud/Yusr/blob/main/lib/analyze.ts) · [Explore the market data code](https://github.com/Anas-Aboud/Yusr/blob/main/lib/market.ts)
 
