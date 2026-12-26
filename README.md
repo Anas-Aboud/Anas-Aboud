@@ -1,6 +1,6 @@
 # Anas Al Munyah
 
-I study Software Engineering at the University of Jeddah. I'm looking for **internships and part-time roles** in software development, testing or analysis.
+Software Engineering student at the University of Jeddah | AI agents, automation, data analysis and software testing | Open to internships and part-time roles
 
 [LinkedIn](https://www.linkedin.com/in/anas-al-munyah-59506a347/) · [Interactive project demos](https://anas-al-munyah-demos.anas-aboud.chatgpt.site/)
 
