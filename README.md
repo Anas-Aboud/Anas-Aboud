@@ -10,7 +10,7 @@ Software Engineering student at the University of Jeddah | AI agents, automation
 
 Does a café sell packaged coffee, or does it roast its own beans? That distinction can change which business activities the owner needs to look up. I built Yusr to ask about details like this in everyday Arabic, then turn the answers into a licensing checklist.
 
-I participated in the **تنمية ثون** hackathon with Yusr. I built the interface and API routes with **Next.js, React and TypeScript** and wrote the scripts behind the [regional licence comparisons](https://github.com/Anas-Aboud/Yusr/blob/main/lib/market.ts). The server checks model suggestions against 2,760 entries in a Balady catalog snapshot.
+I participated in the **Tanmiyah Thon** hackathon with Yusr. I built the interface and API routes with **Next.js, React and TypeScript** and wrote the scripts behind the [regional licence comparisons](https://github.com/Anas-Aboud/Yusr/blob/main/lib/market.ts). The server checks model suggestions against 2,760 entries in a Balady catalog snapshot.
 
 ## Selected team coursework
 
