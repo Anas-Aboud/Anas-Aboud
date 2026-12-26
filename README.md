@@ -1,45 +1,23 @@
-# Hi, I'm Anas Aboud
+# Anas Al Munyah
 
-**Software Engineering student at the University of Jeddah**  
-Jeddah, Saudi Arabia | Seeking a software engineering internship
+I study Software Engineering at the University of Jeddah and am looking for **internships and part-time technical roles** in software development, testing, or analysis.
 
-I built the frontend for an NBA player-search course project and contributed design work to academic team projects about inventory management and virtual queues. The projects below show what I worked on and what each prototype can do.
+## [Yusr · يُسر](https://github.com/Anas-Aboud/Yusr) — Saudi business licensing in Arabic
 
-## Selected projects
+[Try the Arabic demo](https://yusr-sa.vercel.app/) · [See how activity matching works](https://github.com/Anas-Aboud/Yusr/blob/main/lib/analyze.ts) · [Explore the market data code](https://github.com/Anas-Aboud/Yusr/blob/main/lib/market.ts)
 
-### [NBA Player Search](https://github.com/Anas-Aboud/nba-player-search)
+Does a café sell packaged coffee, or does it roast its own beans? That distinction can change which business activities the owner needs to look up. I built Yusr to ask about details like this in everyday Arabic, then turn the answers into a licensing checklist.
 
-**Completed academic team project | Frontend implementation by me**
+I was the **sole developer** and used AI tools during development. I built the interface and API routes with **Next.js, React and TypeScript**. The server checks model suggestions against 2,760 entries in a Balady catalog snapshot. I also built the data processing scripts behind the regional licence comparisons.
 
-- Built the interface with HTML, CSS, and JavaScript for a three-person course team.
-- Used `fetch`, `async/await`, and the balldontlie REST API to retrieve player data.
-- Rendered results in the DOM and handled validation, empty results, API failures, and reset behavior.
-- The public-ready version removes the API key that was embedded in the original course file.
+## Selected team coursework
 
-### [AutoStock Inventory System](https://github.com/Anas-Aboud/autostock-system-analysis)
+| Project | My contribution |
+| --- | --- |
+| [NBA Player Search](https://github.com/Anas-Aboud/nba-player-search) | Implemented the HTML, CSS and JavaScript frontend, including REST requests, validation, results and error handling. |
+| [AutoStock](https://github.com/Anas-Aboud/autostock-system-analysis) | Wrote inventory requirements, mapped events and use cases, and designed Figma screens for stock monitoring and restocking. |
+| [LineUP](https://github.com/Anas-Aboud/lineup-virtual-queue-ux) | Analyzed queueing problems, co-designed three task flows and contributed to the high-fidelity screens and written walkthrough. |
 
-**Academic team project | Design and analysis prototype**
+AutoStock and LineUP include interactive web prototypes with simulated data. The repositories separate those demos from the original course designs.
 
-- Designed Figma interfaces for inventory monitoring and automated restocking workflows.
-- Created the event table, functional and non-functional requirements, and UML use case diagram.
-- This is a documented prototype; no working backend, database, or automated ordering service has been implemented.
-
-### [LineUP Virtual Queue App](https://github.com/Anas-Aboud/lineup-virtual-queue-ux)
-
-**Academic team project | HCI prototype**
-
-- Analyzed queue-management problems and translated research into a user need, insight, and task.
-- Co-created three low-fidelity task flows for viewing, joining, and leaving queues.
-- Contributed to the high-fidelity section: seven unique interfaces covering queue discovery, joining, tracking, leaving, and profile management, plus the program explanation.
-- This is a UI/UX prototype; it is not an implemented mobile application.
-
-
-## Skills demonstrated in the reviewed files
-
-- **Web:** HTML, CSS, JavaScript, DOM manipulation, responsive design
-- **APIs:** Fetch API, REST API consumption, async/await, basic error handling
-- **Analysis and design:** Figma, UML, use case modeling, requirements analysis, stakeholder analysis, HCI
-
-## What I am looking for
-
-I am looking for an internship where I can contribute to scoped development tasks, learn from code review, practice debugging and testing, and understand how frontend, backend, API, and database work fit together in a real engineering team.
+I’m interested in AI agents and automation, especially how to test their decisions. My other interests are data analysis, business analysis and software testing.
