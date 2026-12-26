@@ -8,7 +8,7 @@ I study Software Engineering at the University of Jeddah and am looking for **in
 
 Does a café sell packaged coffee, or does it roast its own beans? That distinction can change which business activities the owner needs to look up. I built Yusr to ask about details like this in everyday Arabic, then turn the answers into a licensing checklist.
 
-I was the **sole developer** and used AI tools during development. I built the interface and API routes with **Next.js, React and TypeScript**. The server checks model suggestions against 2,760 entries in a Balady catalog snapshot. I also built the data processing scripts behind the regional licence comparisons.
+I participated in the **تنمية ثون** hackathon with Yusr. I built the interface and API routes with **Next.js, React and TypeScript** and wrote the scripts that compare regional licence data. The server checks model suggestions against 2,760 entries in a Balady catalog snapshot.
 
 ## Selected team coursework
 
